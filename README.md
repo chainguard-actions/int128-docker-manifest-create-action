@@ -18,6 +18,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.29.0 | [`v2.29.0`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/tree/v2.29.0) | [`a118e9f`](https://github.com/int128/docker-manifest-create-action/commit/a118e9fe12455375d4810aa318c20e6dba77288e) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/blob/v2.29.0/HARDENING.md) |
 | v2.30.0 | [`v2.30.0`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/tree/v2.30.0) | [`d6ac360`](https://github.com/int128/docker-manifest-create-action/commit/d6ac360314337bbfb870747d9616b83118acb330) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/blob/v2.30.0/HARDENING.md) |
 | v2.31.0 | [`v2.31.0`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/tree/v2.31.0) | [`3017ee3`](https://github.com/int128/docker-manifest-create-action/commit/3017ee3111145ac278bd27bf53b934f73def55af) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/blob/v2.31.0/HARDENING.md) |
+| v2.32.0 | [`v2.32.0`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/tree/v2.32.0) | [`4bd2c64`](https://github.com/int128/docker-manifest-create-action/commit/4bd2c64f8c6eebf742e4b7291987741e1e9aff9a) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-docker-manifest-create-action/blob/v2.32.0/HARDENING.md) |
 
 ## Privacy
 
